@@ -1,5 +1,5 @@
 {
-  "name": "school-menu-card",
+  "name": "bitebell",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -8,7 +8,7 @@
     "watch": "node scripts/build.mjs --watch",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "package": "npm run build && cd dist && zip -qr ../school-menu-card.zip ."
+    "package": "npm run build && cd dist && zip -qr ../bitebell.zip ."
   },
   "devDependencies": {
     "@types/chrome": "^0.0.270",
