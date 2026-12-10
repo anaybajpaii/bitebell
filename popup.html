@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>BiteBell</title>
+    <style>
+      body {
+        margin: 0;
+        width: 300px;
+        padding: 14px;
+        box-sizing: border-box;
+        font: 13px/1.4 system-ui, sans-serif;
+        color: #111827;
+        background: #ffffff;
+      }
+      h1 { margin: 0 0 10px; font-size: 16px; }
+      .status { padding: 10px 12px; border-radius: 10px; background: #f3f4f6; }
+      #title { font-weight: 700; }
+      #detail { color: #6b7280; margin-top: 2px; }
+      button {
+        width: 100%;
+        margin-top: 10px;
+        padding: 9px 10px;
+        border: 0;
+        border-radius: 8px;
+        font: 600 13px system-ui, sans-serif;
+        cursor: pointer;
+      }
+      #pick { background: #f97316; color: #ffffff; }
+      #refresh { background: #e5e7eb; color: #111827; }
+      button:disabled { opacity: 0.5; cursor: default; }
+      label { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+      #message { min-height: 18px; margin-top: 10px; color: #6b7280; }
+    </style>
+  </head>
+  <body>
+    <h1>BiteBell</h1>
+    <div class="status">
+      <div id="title">Loading...</div>
+      <div id="detail"></div>
+    </div>
+    <button id="pick">Pick the menu on this page</button>
+    <button id="refresh">Refresh now</button>
+    <label><input type="checkbox" id="card" /> Show the menu card</label>
+    <label><input type="checkbox" id="notify" /> Meal notifications</label>
+    <div id="message"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
