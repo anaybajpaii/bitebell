@@ -13,6 +13,7 @@ const detail = byId("detail");
 const message = byId("message");
 const pick = byId<HTMLButtonElement>("pick");
 const refresh = byId<HTMLButtonElement>("refresh");
+const settingsButton = byId<HTMLButtonElement>("settings");
 const card = byId<HTMLInputElement>("card");
 const notify = byId<HTMLInputElement>("notify");
 
@@ -65,6 +66,11 @@ refresh.addEventListener("click", async () => {
   }
   say(result?.ok ? `Updated: found ${result.meals} meals.` : (result?.error ?? "Could not reach BiteBell."));
   await showStatus();
+});
+
+settingsButton.addEventListener("click", () => {
+  void chrome.runtime.openOptionsPage();
+  window.close();
 });
 
 card.addEventListener("change", () => void saveSettings());

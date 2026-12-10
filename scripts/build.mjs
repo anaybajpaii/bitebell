@@ -10,10 +10,11 @@ const entries = {
   popup: "src/popup/index.ts",
   offscreen: "src/offscreen/index.ts",
   picker: "src/picker/index.ts",
+  options: "src/options/index.ts",
 };
 
 const entryPoints = Object.fromEntries(Object.entries(entries).filter(([, file]) => existsSync(file)));
-const statics = ["manifest.json", "popup.html", "offscreen.html"];
+const statics = ["manifest.json", "popup.html", "options.html", "offscreen.html"];
 
 await rm("dist", { recursive: true, force: true });
 await mkdir("dist", { recursive: true });
